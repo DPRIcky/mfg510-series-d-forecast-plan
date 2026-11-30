@@ -107,7 +107,7 @@ Same forecasts, but now a warehouse with no capacity limit orders lots of Q unit
 | 13 | Step 4 helpers (off until the team chooses the change) |
 | 14 | Saves all tables to `task4_outputs/` for the slides |
 
-**Status (2026-11-30): the notebook runs on the real team data.** Inputs: `classical_forecasts.csv` (Regression + DES, extracted from Anshley's Excel), `Neel/network_forecast.csv`, `Jeremey/plans.csv` (only `X_Network`; Regression and DES plans come from the notebook's LP). Placeholder outputs were deleted.
+**Status (2026-11-30): the notebook runs on the real team data.** Inputs: `classical_forecasts.csv` (Regression + DES, extracted from Anshley's Excel), `Neel/network_forecast.csv`, `Jeremey/plans-2.csv` (Jeremy's MATLAB/CVX plans for all three forecasts; they match the notebook's LP to 0.0000 units). Placeholder outputs were deleted.
 
 ---
 
