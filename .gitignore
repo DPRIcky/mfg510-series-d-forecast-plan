@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+# exact duplicate of Jeremey/plans.csv
+Jeremey/plans-1.csv
